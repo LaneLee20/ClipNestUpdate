@@ -1,11 +1,11 @@
 {
-  "version": "1.41",
-  "notes": "新增：自定义快捷键扩到三组，都能单独改——唤出/隐藏（Ctrl + Shift + V）、一键回到「全部记录」（Ctrl + Shift + 1）、切换搜索框星标/全部（Ctrl + Shift + 2）。三组不能设成同一个组合键，保存前会提示。本版为干净版，不含任何预置数据。",
+  "version": "1.42",
+  "notes": "更新通道迁移到 GitHub：检查更新/自动更新已改用 GitHub 仓库，内置 gh-proxy / ghfast 双加速镜像，在国内无代理也能正常检查并下载更新。本版为干净版，不含任何预置数据。",
   "files": [
     "part_00.bin",
     "part_01.bin",
     "part_02.bin"
   ],
-  "total": 316928,
-  "sha256": "778b47d95e4dec3a47ae712bb240925b562b30226c6433e9ba7f93dff1b325cc"
+  "total": 317952,
+  "sha256": "2001ff196243030e226247b2dc47b8d2ce1e5ad86eb59190536dd36b2c43ff8f"
 }
